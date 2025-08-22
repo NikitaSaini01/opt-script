@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xfinity Modal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="xfinity-modal-overlay-test" id="xfinityModalOverlayTest">
+    <div class="xfinity-modal-test" id="xfinityModalTest">
+        <div class="xfinity-modal-header">
+            <button class="xfinity-close-btn" onclick="window.closeXfinityModal()">×</button>
+            <h2 class="xfinity-modal-title">You're continuing without your included Unlimited mobile line. Are you sure?</h2>
+        </div>
+
+        <div class="xfinity-modal-body">
+            <h3 class="xfinity-subtitle">Switching to Xfinity Mobile is easy</h3>
+            
+            <div class="xfinity-features">
+                <div class="xfinity-feature">
+                    <div class="xfinity-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                        </svg>
+                    </div>
+                    <div class="xfinity-feature-content">
+                        <div class="xfinity-feature-title">Keep your number</div>
+                        <div class="xfinity-feature-description">If you don't want a new number you can easily transfer your current number.</div>
+                    </div>
+                </div>
+
+                <div class="xfinity-feature">
+                    <div class="xfinity-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <div class="xfinity-feature-content">
+                        <div class="xfinity-feature-title">Get up to $500 back to switch</div>
+                        <div class="xfinity-feature-description">Help pay off your old contract with up to $500 back via virtual prepaid card.</div>
+                    </div>
+                </div>
+
+                <div class="xfinity-feature">
+                    <div class="xfinity-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17 2H7c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM7 4h10v1H7V4zm0 15V7h10v12H7z"/>
+                        </svg>
+                    </div>
+                    <div class="xfinity-feature-content">
+                        <div class="xfinity-feature-title">Bring your phone or shop deals</div>
+                        <div class="xfinity-feature-description">Keep the phone you love or find great deals on the latest devices.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="xfinity-modal-actions">
+            <button class="xfinity-btn-primary" onclick="window.addMobileLineXfinity()">Add included Unlimited mobile line</button>
+            <button class="xfinity-btn-secondary" onclick="window.continueInternetOnlyXfinity()">Continue with internet only</button>
+        </div>
+
+        <div class="xfinity-disclaimer">
+            Xfinity Internet is required for Xfinity Mobile.<br>
+            Line limitations apply. Reduced speeds after 20 GB of usage per line. Data thresholds may vary. Mobile line $0/mo for 12 months, then regular rates apply.<br>
+            One-time $25/line mobile activation fee applies. Taxes and fees extra.
+        </div>
+    </div>
+</div>
+
+
+    <script src="flikerlessly.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
